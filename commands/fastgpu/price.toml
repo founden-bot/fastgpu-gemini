@@ -1,0 +1,6 @@
+description = "Live cloud rental prices for a GPU, e.g. /fastgpu:price H100 SXM"
+prompt = """
+Use the fastgpu `list_gpu_prices` tool to find the live cloud rental price of this GPU: {{args}}
+
+If no GPU was named, list the flagship tier. Answer with the cheapest live price per GPU-hour, the provider, how many providers rent it, the time the data was read, and the GPU's page_url. Mention a second offer when the result includes one.
+"""

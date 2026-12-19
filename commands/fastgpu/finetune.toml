@@ -1,0 +1,6 @@
+description = "What a LoRA, QLoRA or full fine-tune costs on every GPU, e.g. /fastgpu:finetune Qwen/Qwen3-8B lora 30M tokens"
+prompt = """
+Use the fastgpu `estimate_finetune_cost` tool for this fine-tune: {{args}}
+
+Read the model, the method (lora, qlora or full) and the training tokens (or examples and epochs) from the request, and use the tool's defaults for anything not given. Report the GPU memory the run needs and the five cheapest ways to run it: GPU, count, hours, total cost and provider, with each row's links. State the utilization assumption (mfu) the estimate uses.
+"""

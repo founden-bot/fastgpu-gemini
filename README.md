@@ -1,0 +1,37 @@
+# FastGPU extension for Gemini CLI
+
+Ask Gemini CLI what a GPU costs to rent right now, which cloud runs your model cheapest, and what a fine-tune will cost. The extension connects FastGPU's hosted, read-only MCP server (`https://fastgpu.co/api/mcp`), which reads live prices from GPU marketplaces, neoclouds and hyperscalers through the day. No API key, nothing to run locally.
+
+## Install
+
+```bash
+gemini extensions install https://github.com/founden-bot/fastgpu-gemini
+```
+
+Restart Gemini CLI, then ask in plain words or use the commands below.
+
+## Commands
+
+| Command | What it does |
+| --- | --- |
+| `/fastgpu:price H100 SXM` | Cheapest live price per GPU-hour for a GPU, the provider and how many providers rent it |
+| `/fastgpu:fit serve Llama 3.3 70B at 8-bit` | VRAM the job needs and the cheapest GPU configurations that fit it |
+| `/fastgpu:finetune Qwen/Qwen3-8B lora 30M tokens` | Memory, hours and total cost of a fine-tune on every GPU that can hold it |
+
+Plain questions work too: "Where is a B200 cheapest to rent right now?", "How much VRAM does DeepSeek V3 need at 4-bit, and what's the cheapest setup?"
+
+## Tools
+
+- `list_gpu_prices`: one row per GPU model with its cheapest live on-demand price, the provider and the number of providers.
+- `match_workload`: ranks GPU configurations that can run a described job by live price, with VRAM sizing.
+- `estimate_finetune_cost`: LoRA, QLoRA or full fine-tune cost on every GPU that can hold the run.
+
+Each answer links to the GPU's live price page on [fastgpu.co](https://fastgpu.co), where every offer is listed with its provider, region and billing terms. How prices are read and checked: [fastgpu.co/methodology](https://fastgpu.co/methodology).
+
+Also available: the same server for [Claude](https://claude.ai/directory/fastgpu) and any MCP client (`https://fastgpu.co/api/mcp`), the [REST API](https://fastgpu.co/docs), and the open CC BY 4.0 [price dataset](https://github.com/founden-bot/fastgpu-cloud-gpu-prices).
+
+Some of the links are from our partners. We might earn a commission if you click one.
+
+## License
+
+MIT

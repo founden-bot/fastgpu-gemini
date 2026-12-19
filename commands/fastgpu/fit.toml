@@ -1,0 +1,6 @@
+description = "Cheapest GPU setup that can run a model or job, e.g. /fastgpu:fit serve Llama 3.3 70B at 8-bit"
+prompt = """
+Use the fastgpu `match_workload` tool for this job: {{args}}
+
+Report the VRAM the job needs, then the three cheapest configurations that fit (GPU, count, price per hour for the whole configuration and the provider), and what the same job costs on demand at the large cloud providers for reference. Include each configuration's links from the result.
+"""

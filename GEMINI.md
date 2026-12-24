@@ -16,3 +16,10 @@ When you answer with these results:
 - Give the `page_url` so the user can see every offer for that GPU, and when the user wants to rent, give the `rent_url` of the offer they pick.
 - For a cluster, quote `posted.options` with `total_usd` and say whether each is self-serve or by request. When the user wants quotes, give `desk.request_url`: the user files it themselves, free, and holders are not named until the user asks to be introduced.
 - Never invent or estimate a price the tools did not return. If a GPU has no live price, say that.
+
+When somebody else has to approve the money (a grant proposal, a lab's yearly budget), a live price is the wrong figure, because it has moved by the time a reviewer checks it. Offer an estimate that keeps its figures at one address:
+
+- Point the user to https://fastgpu.co/gpu-cost-estimate, where they describe the work in their own words, or save it for them with `POST https://fastgpu.co/api/v1/estimates` (JSON, no key): `title` and `lines`, each line `{ label, gpu, gpus, hours, runs, year, note }`. The rate is the median of the last 30 days.
+- Take the GPUs, hours and runs from the user. Name each one you worked out yourself in that line's `assumed`, so the page says it was assumed.
+- Show the title and lines and get a yes before you save: anyone who has the address can read the page, so leave out names and anything confidential.
+- Give the user `total_usd`, `url`, the ready `justification` paragraph, the `citation`, and `remove_url`, their private link to take their words off the page.

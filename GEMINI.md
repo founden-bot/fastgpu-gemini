@@ -6,8 +6,10 @@ Use its tools when the user asks what a GPU costs to rent, where a GPU or a mode
 
 - `list_gpu_prices`: the cheapest live on-demand price per GPU-hour for each GPU model, the provider offering it and how many providers rent it. Use `gpu` for a model or family, `single_gpu` for independently rentable cards and `in_stock` for recently confirmed capacity when the tool supports those filters. A one-card request needs a verified minimum of one. Broader comparisons can filter by `vendor` or `tier`.
 - `match_workload`: the cheapest GPU configurations that can run a described job (for example "serve Llama 3.3 70B at 8-bit" or "fine-tune Qwen3 8B with LoRA"), with the VRAM it needs, the GPU count and the price of the whole configuration. Add `duration_hours` for a job total, `budget_usd_hr` for a hard cap, `region` (US, EU, ASIA) for data residency.
-- `estimate_finetune_cost`: for a LoRA, QLoRA or full fine-tune, every GPU that can hold the run, how long it takes and what the whole job costs, cheapest job first.
+- `estimate_finetune_cost`: for a LoRA, QLoRA or full fine-tune, every GPU that can hold the run, how long it takes (backed by real measured speeds across 8 rented cloud GPUs: B200, H200, H100 SXM, A100 80GB, RTX 5090, RTX 4090, RTX PRO 4500, A40) and what the whole job costs, cheapest job first.
+- `plan_gpu_job`: unified job-cost, wall-clock runtime, deadline, and spot vs on-demand checkpoint planner for LoRA/QLoRA, GRPO, Flux/video LoRA, and batch inference runs (`GET https://fastgpu.co/api/v1/job-cost`).
 - `price_gpu_cluster`: for many data-center GPUs held for a term (for example 64 B200 for 3 months), every posted cluster or commitment rate that applies to that exact size and term with the whole order's cost, the capacity listed on FastGPU's brokerage desk that could serve it, and `desk.request_url`, the desk's request form pre-filled with the order. Send `gpu`, `gpus`, `days`, and `region` when the user states one.
+- `check_gpu_quote`: benchmark a quoted GPU cluster or reserved term rate against live market medians (`GET https://fastgpu.co/api/v1/quote-check`).
 
 When you answer with these results:
 

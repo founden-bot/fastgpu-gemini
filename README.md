@@ -1,6 +1,18 @@
 # FastGPU extension for Gemini CLI
 
 Ask Gemini CLI what a GPU costs to rent right now, which cloud GPU box runs your open-weight LLM, image, or video model cheapest without OOM, and what a fine-tune will cost. The extension connects FastGPU's hosted, read-only MCP server (`https://fastgpu.co/api/mcp`), which reads live prices from GPU marketplaces, neoclouds and hyperscalers through the day. No API key, nothing to run locally.
+<!-- workload-budget -->
+## Budget a quarter of fine-tuning, serving and batch inference
+
+[Compare live rentals](https://fastgpu-gpu-workload-budget.static.hf.space/#from=gemini) for one dense model. Include startup time, spot interruptions, disk and transfer charges. Reopen the link before renting to see how the total changed.
+
+With the full plugin installed, ask for the [workload budget skill](skills/gpu-workload-budget/) or try
+
+> /fastgpu:budget Budget an 8B dense model for Q1 2027. Run 13 QLoRA jobs of 50M tokens each, serve it 24 hours a day and process 90 offline batches of 50M input and 10M output tokens each. Compare spot with one interruption per job against on-demand. Keep the total under $500.
+
+The optional local calculator uses Node.js with built-in fetch. It sends numeric sizing inputs and workload settings to the public FastGPU price APIs. Your spending limit and cost adjustments stay local unless you share the plan link. The hosted MCP connection alone supports individual job and inference quotes.
+<!-- /workload-budget -->
+
 
 ## Install
 

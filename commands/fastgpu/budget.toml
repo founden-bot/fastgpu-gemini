@@ -1,0 +1,6 @@
+description = "Compare Q1 2027 GPU costs for fine-tuning, online and batch inference with setup, spot restarts and disk charges"
+prompt = """
+Use the FastGPU gpu-workload-budget skill for the following workload request: {{args}}
+
+Give the least expensive complete plan among the returned in-stock rentals, the cost without spot and the best single cloud if available. Explain what's included, label assumptions and give the link to reprice the same work. If the skill cannot run locally, use the read-only plan_gpu_job and plan_monthly_inference tools for the relevant workloads and show the inputs for https://fastgpu-gpu-workload-budget.static.hf.space/#from=gemini . Do not start a machine or fund an account.
+"""

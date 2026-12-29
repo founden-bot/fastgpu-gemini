@@ -6,7 +6,7 @@ Ask Gemini CLI what a GPU costs to rent right now, which cloud GPU box runs your
 
 [Compare live rentals](https://fastgpu-gpu-workload-budget.static.hf.space/#from=gemini) for one dense model. Include startup time, spot interruptions, disk and transfer charges. Reopen the link before renting to see how the total changed.
 
-With the full plugin installed, ask for the [workload budget skill](skills/gpu-workload-budget/) or try
+Install the extension with the command below and restart Gemini CLI. The [workload budget skill](skills/gpu-workload-budget/) also compares month-to-month servers for the endpoint. Try this example.
 
 > /fastgpu:budget Budget an 8B dense model for Q1 2027. Run 13 QLoRA jobs of 50M tokens each, serve it 24 hours a day and process 90 offline batches of 50M input and 10M output tokens each. Compare spot with one interruption per job against on-demand. Keep the total under $500.
 

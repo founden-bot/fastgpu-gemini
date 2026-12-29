@@ -41,6 +41,8 @@ Plain questions work too: "Which GPU runs FLUX.1-dev or HunyuanVideo 1.5 cheapes
 
 Each answer links to the GPU's live price page on [fastgpu.co](https://fastgpu.co), where every offer is listed with its provider, region and billing terms. Web calculators & model guides: [VRAM calculator](https://fastgpu.co/vram-calculator) · [Best GPU by model](https://fastgpu.co/best-gpu-for) · [ComfyUI](https://fastgpu.co/best-gpu-for/comfyui) · [AI video cost](https://fastgpu.co/ai-video-cost). How prices are read and checked: [fastgpu.co/methodology](https://fastgpu.co/methodology).
 
+Q1 2027 budget tools: [24/7 GPU vs. LLM API break-even calculator](https://fastgpu.co/gpu-inference-cost-calculator?utm_source=github&utm_medium=readme&utm_campaign=fastgpu-gemini) · [Dedicated bare-metal GPU servers](https://fastgpu.co/bare-metal-gpu?utm_source=github&utm_medium=readme&utm_campaign=fastgpu-gemini) · [8-GPU server rental](https://fastgpu.co/8-gpu-server-rental?utm_source=github&utm_medium=readme&utm_campaign=fastgpu-gemini) · [Interactive HF Space](https://huggingface.co/spaces/fastgpu/llm-inference-cost-calculator).
+
 Also available: the same server for [Claude](https://claude.ai/directory/fastgpu) and any MCP client (`https://fastgpu.co/api/mcp`), the [REST API](https://fastgpu.co/docs), and the open CC BY 4.0 [price dataset](https://github.com/founden-bot/fastgpu-cloud-gpu-prices).
 
 Some of the links are from our partners. We might earn a commission if you click one.

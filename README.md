@@ -50,3 +50,9 @@ Some of the links are from our partners. We might earn a commission if you click
 ## License
 
 MIT
+
+<!-- short-job-bill -->
+### Short & repeated GPU job billing (`compare_short_gpu_jobs`)
+
+Compare actual bills across repeated short GPU runs (CI tests, Whisper batches, ComfyUI bursts, OCR) with verified per-start minimum charges and hourly-vs-bill ranking reversals via `compare_short_gpu_jobs` or [fastgpu.co/gpu-cost-calculator](https://fastgpu.co/gpu-cost-calculator?utm_source=gemini&utm_medium=plugin&utm_campaign=short-gpu-jobs).
+<!-- /short-job-bill -->

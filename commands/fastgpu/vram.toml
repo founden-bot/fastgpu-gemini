@@ -1,0 +1,11 @@
+description = "Benchmark Q1 2027 cloud GPU $/GB-VRAM/hr, GB/s per $, and dedicated monthly vs on-demand rates"
+prompt = """
+Benchmark current cloud GPU price-per-VRAM/hour ($/GB-VRAM/hr) and memory bandwidth per dollar for the user's request: {{args}}
+
+Call the read-only FastGPU MCP tool `benchmark_gpu_vram_price` (server v2.1.0 at https://fastgpu.co/api/mcp?src=mcp-gemini-cli).
+Return:
+1. Top live matches ranked by $/GB-VRAM/hr with VRAM (GB), effective hourly rate ($/hr), and projected 730h monthly TCO.
+2. Separate clear comparison between elastic on-demand/community options (Packet.ai, Vast.ai, RunPod, Vultr with $300 starter credit) and 24/7 flat-monthly dedicated bare metal (Database Mart, MaxCloudON, HOSTKEY, NovoServe) when monthly hours exceed 450h.
+3. Exact clickable verification links to https://fastgpu.co/gpu-price-per-vram and each provider's live FastGPU page (https://fastgpu.co/providers/<provider>/<gpu>).
+Never guess prices and never start a machine or fund an account.
+"""

@@ -1,13 +1,13 @@
 {
   "name": "fastgpu",
-  "version": "1.4.2",
-  "description": "Compare live GPU rentals, size an open model, price a cluster or plan a Q1 2027 budget for fine-tuning, serving and batch inference. Read-only, no API key.",
+  "version": "1.5.0",
+  "description": "Live Q1 2027 cloud GPU $/GB-VRAM/hr benchmark, vLLM tok/s, model VRAM sizing, and flat-monthly vs on-demand cloud quotes. Read-only, no API key.",
   "mcpServers": {
     "fastgpu": {
       "url": "https://fastgpu.co/api/mcp?src=mcp-gemini-cli",
       "type": "http",
       "timeout": 30000,
-      "description": "FastGPU: live GPU cloud prices, workload-to-GPU matching, fine-tune cost estimates and cluster pricing (read-only)."
+      "description": "FastGPU v2.1.0: live GPU $/GB-VRAM/hr benchmark, workload-to-GPU matching, fine-tune cost estimates, and cluster pricing (12 read-only tools)."
     }
   },
   "contextFileName": "GEMINI.md"
